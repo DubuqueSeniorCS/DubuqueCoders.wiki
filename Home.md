@@ -11,4 +11,4 @@ Coding is more about creating your own future than it is about computers.  Anyon
 6. [Why Coding is the Job Skill of the Future](https://www.fastcompany.com/3060883/the-future-of-work/why-coding-is-the-job-skill-of-the-future-for-everyone)
 7. [SPARKED: A Live Interaction Between Humans and Quadcopters](http://youtu.be/6C8OJsHfmpI) - "Any sufficiently advanced technology is indistinguishable from magic."-Arthur C Clarke
 
-Let's start with a [Design Challenge for 2016](https://github.com/vesperman/DubuqueCoders/wiki/Design-Challenge-2016).
+Let's start with a [Design Challenge for 2016](https://github.com/DubuqueSeniorCS/DubuqueCoders/wiki/Design-Challenge-2016).
