@@ -1,4 +1,4 @@
-# Learning 
+# Using MQTT to Control LEDs over the Internet 
 
 ## Hackaday Series
 
@@ -44,3 +44,9 @@ http://codepen.io/fenwick/pen/JRyyBr
 ### Node:
 
 https://www.npmjs.com/package/mqtt
+
+
+# Arduino
+
+Code and setup used during demo
+https://github.com/DubuqueSeniorCS/DubuqueCoders/tree/master/Arduino
