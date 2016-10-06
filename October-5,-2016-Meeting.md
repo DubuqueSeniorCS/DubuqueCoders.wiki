@@ -1,4 +1,6 @@
-# Using MQTT to Control LEDs over the Internet 
+# MQTT to Control LEDs over the Internet 
+
+![Block Diagram using MQTT](https://github.com/DubuqueSeniorCS/DubuqueCoders/blob/master/Arduino/jack-o-candle2/MQTT-nodered-Arduino.jpg)
 
 ## Hackaday Series
 
