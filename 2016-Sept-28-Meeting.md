@@ -1,3 +1,5 @@
+# Cloud9 Environment and JavaScript Fun
+
 Have each student login to cloud9 using the nodejs chat app workspace they created in our first week and try out steps to debug server and client side. 
 [Watch this video] (https://docs.c9.io/docs/debugging-your-code)
 
