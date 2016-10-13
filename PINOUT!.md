@@ -1,0 +1,1 @@
+Make sure sure sure you are using the correct pinout for the pi you are using. 
