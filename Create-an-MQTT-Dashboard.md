@@ -24,7 +24,7 @@ This is a web UI challenge in node-red for our jack-o-lantern project. Each stud
 Prizes awarded for all participants that demo a workspace during the October 26 meeting.  Special recognition for most efficient, best coopetition, easiest to use, best in show and craziest.
 
 Student can read the [Node RED Programming Guide – Programming the IoT](http://noderedguide.com/) for help.
-The most important steps are in [Lecture 3](http://noderedguide.com/index.php/2015/10/28/node-red-lecture-3-basic-nodes-and-flows/).
+The most important tutorials are in [Lecture 3](http://noderedguide.com/index.php/2015/10/28/node-red-lecture-3-basic-nodes-and-flows/) & [Lecture 7](http://noderedguide.com/index.php/2016/05/17/lecture-7-dashboards-and-ui-techniques-for-node-red/).
 
 #Tip to get started from new nodejs workspace
 
