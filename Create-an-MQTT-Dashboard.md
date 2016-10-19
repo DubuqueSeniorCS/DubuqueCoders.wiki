@@ -7,7 +7,7 @@ This is a web UI challenge in node-red for our jack-o-lantern project. Each stud
 
 2. The dashboard shall have at least 1 switch control for adjusting the LED state.
 
-3. The node-red flow shall send messages on MQTT output node to mqtt://test.mosquitto.org topic "jack-o-lantern_led" with payload of either "on" or "off" to set the LED state. (client ID, username, password shall be provided at 5pm on Wednesday from wiki.)
+3. The node-red flow shall send messages on MQTT output node to broker broker.hivemq.com topic "dubuque/coders/pumpkin/led" with message payload of either "on" or "off" to set the LED state.
 
 ##Wants:
 A. The dashboard should look cool.
@@ -22,7 +22,7 @@ D. The node-red flow should be well commented and easy to understand.
 Prizes awarded for all participants that demo workspace at October 26 meeting.  Special recognition for most efficient, best coopetition, easiest to use, best in show and craziest.
 
 Student can read the [Node RED Programming Guide – Programming the IoT](http://noderedguide.com/) for help.
-
+The most important steps are in [Lecture 3](http://noderedguide.com/index.php/2015/10/28/node-red-lecture-3-basic-nodes-and-flows/).
 
 #Tip to get started from new nodejs workspace
 
