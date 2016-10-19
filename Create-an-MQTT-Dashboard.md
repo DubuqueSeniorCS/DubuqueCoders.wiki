@@ -10,15 +10,15 @@ This is a web UI challenge in node-red for our jack-o-lantern project. Each stud
 3. The node-red flow shall send messages on MQTT output node to broker broker.hivemq.com topic "dubuque/coders/pumpkin/led" with message payload of either "on" or "off" to set the LED state.
 
 ##Wants:
-A. The dashboard should look cool.
+1. The dashboard should look cool.
 
-B. The dashboard should work for smartphone and desktop computer browsers.
+2. The dashboard should work for smartphone and desktop computer browsers.
 
-C. The dashboard should describe the project and how to use the controls.
+3. The dashboard should describe the project and how to use the controls.
 
-D. The node-red flow should be well commented and easy to understand.
+4. The node-red flow should be well commented and easy to understand.
 
-E. The dashboard should be tested. (Demonstrate these tests for the group during next meeting.)
+5. The dashboard should be tested. (Demonstrate these tests for the group during next meeting.)
 
 
 Prizes awarded for all participants that demo a workspace during the October 26 meeting.  Special recognition for most efficient, best coopetition, easiest to use, best in show and craziest.
