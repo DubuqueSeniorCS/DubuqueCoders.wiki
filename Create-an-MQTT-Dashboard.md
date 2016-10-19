@@ -21,7 +21,7 @@ D. The node-red flow should be well commented and easy to understand.
 E. The dashboard should be tested. (Demonstrate these tests for the group during next meeting.)
 
 
-Prizes awarded for all participants that demo workspace at October 26 meeting.  Special recognition for most efficient, best coopetition, easiest to use, best in show and craziest.
+Prizes awarded for all participants that demo a workspace during the October 26 meeting.  Special recognition for most efficient, best coopetition, easiest to use, best in show and craziest.
 
 Student can read the [Node RED Programming Guide – Programming the IoT](http://noderedguide.com/) for help.
 The most important steps are in [Lecture 3](http://noderedguide.com/index.php/2015/10/28/node-red-lecture-3-basic-nodes-and-flows/).
