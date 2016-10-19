@@ -26,9 +26,12 @@ Student can read the [Node RED Programming Guide – Programming the IoT](http:/
 
 #Tip to get started from new nodejs workspace
 
-Install Node-RED-dashboard
+##Install Node-RED-dashboard
 
-$ sudo npm install -g node-red
-$ cd ~/.node-red
-$ npm install node-red-dashboard
-$ node-red
+1. $ sudo npm install -g node-red
+
+2. $ cd ~/.node-red
+
+3. $ npm install node-red-dashboard
+
+4. $ node-red
