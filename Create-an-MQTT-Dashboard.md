@@ -18,6 +18,8 @@ C. The dashboard should describe the project and how to use the controls.
 
 D. The node-red flow should be well commented and easy to understand.
 
+E. The dashboard should be tested. (Demonstrate these tests for the group during next meeting.)
+
 
 Prizes awarded for all participants that demo workspace at October 26 meeting.  Special recognition for most efficient, best coopetition, easiest to use, best in show and craziest.
 
