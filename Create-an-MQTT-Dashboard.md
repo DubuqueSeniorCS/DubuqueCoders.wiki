@@ -35,3 +35,6 @@ Student can read the [Node RED Programming Guide – Programming the IoT](http:/
 3. $ npm install node-red-dashboard
 
 4. $ node-red
+
+
+Please plan to share with the group all the things that worked and didn't work.  After each student demonstrates their dashboard, we can integrate the node-red flows with a Raspberry Pi during the October 26 meeting.  The end result of the project could look something like this: https://iotbykarthik.wordpress.com/2016/03/16/arduino-node-red-and-ui-to-switch-led/
