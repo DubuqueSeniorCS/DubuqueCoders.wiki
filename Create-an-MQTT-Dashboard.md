@@ -1,0 +1,34 @@
+The DubuqueCoders are going unsupervised for this one.  There's no meeting this week so instead we have a mini design challenge for you to complete before our next meeting on October 26, 2016.
+
+This is a web UI challenge in node-red for our jack-o-lantern project. Each student will create a new cloud 9 workspace to build a node-red dashboard that is intended for anyone with a web browser to turn our jack-o-lantern led on and off.  Create your dashboard to meet these needs and wants listed below:  
+
+##Needs:
+1. The dashboard shall be personalized with student first and last name for copyright/branding.
+
+2. The dashboard shall have at least 1 switch control for adjusting the LED state.
+
+3. The node-red flow shall send messages on MQTT output node to mqtt://test.mosquitto.org topic "jack-o-lantern_led" with payload of either "on" or "off" to set the LED state. (client ID, username, password shall be provided at 5pm on Wednesday from wiki.)
+
+##Wants:
+A. The dashboard should look cool.
+
+B. The dashboard should work for smartphone and desktop computer browsers.
+
+C. The dashboard should describe the project and how to use the controls.
+
+D. The node-red flow should be well commented and easy to understand.
+
+
+Prizes awarded for all participants that demo workspace at October 26 meeting.  Special recognition for most efficient, best coopetition, easiest to use, best in show and craziest.
+
+Student can read the [Node RED Programming Guide – Programming the IoT](http://noderedguide.com/) for help.
+
+
+#Tip to get started from new nodejs workspace
+
+Install Node-RED-dashboard
+
+$ sudo npm install -g node-red
+$ cd ~/.node-red
+$ npm install node-red-dashboard
+$ node-red
