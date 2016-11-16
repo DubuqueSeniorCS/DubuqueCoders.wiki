@@ -6,3 +6,6 @@ https://hourofpython.trinket.io/a-visual-introduction-to-python#/welcome/an-hour
 
 Join our CodeCombat Clan!
 https://codecombat.com/clans/581a84d337e4502400218a4f
+
+Learn more here! 
+http://interactivepython.org/runestone/static/thinkcspy/index.html
