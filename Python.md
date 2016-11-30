@@ -19,3 +19,6 @@ Next up, Python with the Sense Hat emulator.  Try out the example programs.  Thi
 
 https://trinket.io/sense-hat
 
+Here is another option for learning python. 
+https://py.checkio.org/group/dubuque-coders/
+
