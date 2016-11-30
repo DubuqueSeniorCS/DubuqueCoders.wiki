@@ -1,5 +1,4 @@
-# iLuminate
-February 2, 2017 | 7:30 PM
+Plan to attend this concert on February 2, 2017 | 7:30 PM
 
 iLuminate wowed the nation with their ground-breaking light suits on America’s Got Talent and then took to the road, performing for awestruck crowds around the world. Music, art, and the technological magic of iLuminate bring you a story of adventure and romance told through dance styles ranging from contemporary, hip-hop, Latin, and breaking – all using the power of light. With a mash-up of dazzling wizardry, spectacular dance moves, high-tech effects, and original music, iLuminate delivers this unique dance-in-the-dark event. New York Times says, "Spectacular! Magical! Dazzling!"
 http://www.iluminate.com/videos/
