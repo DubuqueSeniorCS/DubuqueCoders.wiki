@@ -9,6 +9,10 @@ https://codecombat.com/clans/581a84d337e4502400218a4f
 Learn more here! 
 http://interactivepython.org/runestone/static/thinkcspy/index.html
 
+Follow these self guided learning modules.
+https://www.codeclubprojects.org/en-GB/python/
+(username and password available during coding code)
+
 Next up, Python with the Sense Hat emulator.  Try out the example programs.  This will prepare us for the new hardware kits.
 https://trinket.io/sense-hat
 
