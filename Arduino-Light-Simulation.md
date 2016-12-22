@@ -16,4 +16,4 @@ Take a look at this simulation to experiment with using Arduino code to control 
 
 4. Slide the leftmost switch to select YELLOW.
 
-5. Notice the NeoPixel Current increases to 295mA.
+5. Notice the NeoPixel Current increases to 297mA.
