@@ -6,7 +6,7 @@ Take a look at this simulation to experiment with using Arduino code to control 
 [https://circuits.io/circuits/3538056-triangle-lights-color-test/](https://circuits.io/circuits/3538056-triangle-lights-color-test/)
 
 
-# Expected behavior
+# Expected behavior after starting simulation
 
 1. Slide the right most switch to select RED
  
