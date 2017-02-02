@@ -18,25 +18,25 @@ The coding club has reserved a block of 21 seats from HH201 to HH221.  Each stud
 
 I recommend the following agenda:
  
-2:45pm            Meet                           Depart from Senior HS Parking Lot. 
+2:45pm            **Meet**                           Depart from Senior HS Parking Lot. 
 
-2:55pm            Car Pool                      Arrive at UD Heritage Center Park Lot
+2:55pm            **Car Pool**                      Arrive at UD Heritage Center Park Lot
 
-3:00pm            On Campus                 Meet at UD Heritage Center Lobby near box office.
+3:00pm            **On Campus**                 Meet at UD Heritage Center Lobby near box office.
 
-3:10pm            Dance Masterclass     Enter Butler Hall (doors close at 3:15pm) to observe Dance Masterclass
+3:10pm            **Dance Masterclass**     Enter Butler Hall (doors close at 3:15pm) to observe Dance Masterclass
 
-4:30pm            Tech Masterclass        Our time to talk about computer stations and lighting.
+4:30pm            **Tech Masterclass**        Our time to talk about computer stations and lighting.
 
-4:50pm            Walk                            Depart from UD to eat at Magoos
+4:50pm            **Walk**                            Depart from UD to eat at Magoos
 
-5:00pm            Dinner                         Bring Money for Pizza, talk to Mrs. Goranson if money is an issue)
+5:00pm            **Dinner**                         Bring Money for Pizza, talk to Mrs. Goranson if money is an issue)
 
-6:00pm            Preshow                      UD Heritage Center Cyber Cafe (Free)
+6:00pm            **Preshow**                      UD Heritage Center Cyber Cafe (Free)
 
-7:15pm            Tickets                         Meet at Lobby box office to get tickets from Aaron Vesperman
+7:15pm            **Tickets**                         Meet at Lobby box office to get tickets from Aaron Vesperman
 
-7:30pm            Show                            In seats for show
+7:30pm            **Show**                            In seats for show
  
  
  
