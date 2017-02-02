@@ -13,7 +13,7 @@ Cyber Café Knapp Stage Pre-Show Concert (6:00 - 7:00 pm)
 
 ## Details:
 
-The coding club has reserved a block of 21 seats from HH201 to HH221.  Each student, parent and mentor that plans to attend needs to confirm with Amanda so we have an accurate head count by December 21st, 2016.  
+The coding club has reserved a block of 21 seats from HH201 to HH221.  Each student, parent and mentor that plans to attend needs to confirm with Amanda so we have an accurate head count by February 2, 2017.  
 
 
 I recommend the following agenda:
@@ -43,7 +43,7 @@ I recommend the following agenda:
  
 #You Have Tickets To...
 
-   Iluminate Event Reminder 2   
+**   Iluminate **
  
 Thursday, February 2, 2017 | 7:30 p.m.
     JOHN AND ALICE BUTLER HALL
