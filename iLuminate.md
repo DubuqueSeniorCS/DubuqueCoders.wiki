@@ -43,8 +43,8 @@ I recommend the following agenda:
  
 #You Have Tickets To...
 
-**   Iluminate **
- 
+**Iluminate**
+
 Thursday, February 2, 2017 | 7:30 p.m.
     JOHN AND ALICE BUTLER HALL
 
