@@ -9,15 +9,6 @@ Router 10.31.203.182
 
 SSH by default
 
-
-//| First Header  |     SSH       |  VNC  |
-//| ------------- | ------------- | ----- |
-//| pi1  | 22  | 5901  |
-//| pi2  | 26  | 5902  |
-//| pi3  | 24 | 5903  |
-//| pi4  | 25 | 5904  |
-//| pi5  | 27 | 5905  |
-
 | Application name  | External Port |  Internal Port | Device IP# |
 | ------------- | ------------- | ----- | ------- |
 | rp1 ssh | 22 |  |  |
