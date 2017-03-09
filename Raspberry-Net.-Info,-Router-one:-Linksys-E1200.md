@@ -1,6 +1,8 @@
 # Router one: Linksys E1200
 (The one on Mrs. Goranson's desk)
 
+Wi-Fi name = Linksys for coders
+
 raspberrypil 192.168.1.131::5901
 
 Router 10.31.203.182
