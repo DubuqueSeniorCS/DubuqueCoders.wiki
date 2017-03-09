@@ -24,3 +24,22 @@ Running VNC at Startup
                       admin
                       admin
 michaelPi 192.168.1.136
+
+
+
+| Application name  | External Port |  Internal Port | Device IP# |
+| ------------- | ------------- | ----- | ------- |
+| rp1 ssh |  |  |  |
+| rp1 vnc |  |  |  |
+| ------- | ------- | ------- | ------- |
+| rp2 shh |  |  |  |
+| rp2 vnc |  |  | |
+| ------- | ------- | ------- | ------- |
+| rp3 ssh |  |  |  |
+| rp3 vnc |  |  | |
+| ------- | ------- | ------- | ------- |
+| rp4 ssh |  |  | ... |
+| rp4 vnc |  |  | ... |
+| ------- | ------- | ------- | ------- |
+| rp5 ssh |  |  | ... |
+| rp5 vnc |  |  | ... |
