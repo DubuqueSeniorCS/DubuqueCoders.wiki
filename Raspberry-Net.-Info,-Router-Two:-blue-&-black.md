@@ -1,4 +1,6 @@
-# Router 2
+# Router 2 Linksys Ea3500
+
+WI-Fi name: Linksys33868
 
 Router: 10.31.204.151
 
