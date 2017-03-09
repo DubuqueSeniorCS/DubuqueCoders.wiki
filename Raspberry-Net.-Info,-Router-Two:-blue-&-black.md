@@ -1,4 +1,4 @@
-# Router 2 Linksys Ea3500
+# Router 2 Linksys 
 
 WI-Fi name: Linksys33868
 
