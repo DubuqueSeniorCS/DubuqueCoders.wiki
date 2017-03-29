@@ -4,7 +4,7 @@ We have spent too much time getting these on the network. Some are working, some
 
 Here are some options: 
 
-1. School Safety -- see Brittany and Katie 
+1. School Safety/Communication -- see Brittany, Katie and Liam 
 
 2. Environmental Habits --see ?? 
 
