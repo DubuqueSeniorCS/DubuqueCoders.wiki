@@ -1,5 +1,5 @@
 Group Members:
-Katie Hansen\n
+Katie Hansen
 Liam Johnston
 Haley Rhoads
 Brittany Smith
