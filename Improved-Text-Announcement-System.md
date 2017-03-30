@@ -6,8 +6,7 @@ Brittany Smith
 
 Our Goal: 
 Create a discrete but effective communication system between teachers and administrators for alerts throughout the school day.
-|---------------|---------------|---------------|
-|Specific Alerts|Solution|Solution 1|
+
 Specific Alerts:
 Red- High priority, safety concern (sound used) ex. active shooter, fire
 Blue- Low threat weather alerts, ex. early out, weather watch
