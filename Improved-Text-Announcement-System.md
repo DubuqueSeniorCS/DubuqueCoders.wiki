@@ -1,4 +1,4 @@
-**Group Members:  ** 
+********Group Members: **  
 
 Katie Hansen   
 
@@ -10,13 +10,13 @@ Brittany Smith
 
    
 
-**Our Goal:    **
+**Our Goal:**    
 
 Create a discrete but effective communication system between teachers and administrators for alerts throughout the school day.   
 
    
 
-**Specific Alerts:   **
+**Specific Alerts:**     
 
 Red- High priority, safety concern (sound used) ex. active shooter, fire   
 
@@ -26,7 +26,7 @@ Yellow- Low priority, ex. check your email, send student to office
 
    
 
-**Means:   **
+**Means:**   
 
 Administrators could send alerts through a computer system   
 
@@ -34,7 +34,7 @@ All alerts would also be sent to teachers as emails
 
    
 
-**Language:   **
+**Language: **  
 
 Python- To write the code in communicating with the Sense Hat   
 
@@ -42,6 +42,6 @@ HTML- To create the user interface
 
    
 
-**Progress:   **
+**Progress: **  
 
-
+****
