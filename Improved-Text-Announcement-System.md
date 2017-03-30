@@ -17,7 +17,8 @@ Administrators could send alerts through a computer system
 All alerts would also be sent to teachers as emails
 
 Language:
-Java
-HTML
-Python
+Python- To write the code in communicating with the Sense Hat
+HTML- To create the user interface
+
+Progress:
 
