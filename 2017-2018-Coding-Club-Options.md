@@ -24,7 +24,7 @@ Portable Photobooth: (Requires hardware purchase, so please be committed to this
 
 Continue "Alert" system with Larger LED (Liam and Katie heading this)
 
-Midi Sequences and Lights (Jake) 
+Midi Sequences and Lights (Jake,Nadia, Hannah) 
 
 Arduino Projects (Learn while exploring, White boxes, see Mrs. Goranson)
 
