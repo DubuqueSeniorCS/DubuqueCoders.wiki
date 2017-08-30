@@ -25,6 +25,10 @@ Continue "Alert" system with Larger LED (Liam and Katie heading this)
 
 Midi Sequences and Lights (Jake) 
 
-Arduino Projects (Learn while exploring, White boxes, see Mrs. Goranson) 
+Arduino Projects (Learn while exploring, White boxes, see Mrs. Goranson)
+
+Coderz with Brick Bot Robot (Free 14 day Trial, if you like it, we have site a few licences for the semester) 
+[http://gocoderz.com/](http://gocoderz.com/)
+ 
 
  
