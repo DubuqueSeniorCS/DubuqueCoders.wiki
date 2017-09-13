@@ -22,3 +22,5 @@ https://trinket.io/sense-hat
 Here is another option for learning python. 
 https://py.checkio.org/group/dubuque-coders/
 
+Here is a tutorial for using python to make a server:
+https://www.raspberrypi.org/learning/python-web-server-with-flask/
