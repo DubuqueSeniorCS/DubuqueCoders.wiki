@@ -24,3 +24,6 @@ https://py.checkio.org/group/dubuque-coders/
 
 Here is a tutorial for using python to make a server:
 https://www.raspberrypi.org/learning/python-web-server-with-flask/
+
+Here is another one that talks about forms:
+https://pythonspot.com/en/flask-web-forms/
