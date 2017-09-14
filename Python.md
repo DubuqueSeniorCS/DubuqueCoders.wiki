@@ -22,8 +22,8 @@ https://trinket.io/sense-hat
 Here is another option for learning python. 
 https://py.checkio.org/group/dubuque-coders/
 
-Here is a tutorial for using python to make a server:
+Here is a tutorial for using Python and Flask to make a server:
 https://www.raspberrypi.org/learning/python-web-server-with-flask/
 
-Here is another one that talks about forms:
+Here is another one that talks about web forms in Flask:
 https://pythonspot.com/en/flask-web-forms/
